@@ -1,0 +1,206 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#222831"><title>VitoGram Stars | فروشگاه اختصاصی استارز VitoGram</title><link rel="preload" as="image" href="assets/vitogram-logo.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="site-nav.css"><style>
+.store-page{min-height:100vh}.store-header-actions{display:flex;align-items:center;gap:12px}.store-head{padding-top:62px;text-align:center}.store-head .section-tag{margin-bottom:14px}.store-head h1{font-size:clamp(32px,5vw,54px);margin:0 0 15px}.store-head h1 em{color:#a68aff;font-style:normal}.store-head p{max-width:650px;margin:0 auto;color:var(--muted);line-height:2}.store-back{display:inline-flex;align-items:center;gap:9px;margin:25px auto 0;padding:11px 18px;border:1px solid var(--line);border-radius:13px;color:var(--text);background:var(--surface)}.store-rate{width:max-content;max-width:90%;margin:35px auto 0;padding:14px 22px;border:1px solid #a78bfa45;border-radius:15px;background:#8b5cf615;text-align:center}.store-rate strong{display:block;font-size:25px;color:#b69aff}.store-rate small{color:var(--muted)}.store-products{width:min(1000px,90%);margin:38px auto 90px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.store-product{position:relative;padding:30px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(150deg,var(--surface),var(--surface-2));box-shadow:var(--shadow);overflow:hidden}.store-product.featured{border-color:#a78bfa80;background:radial-gradient(circle at 90% 0,#8b5cf626,transparent 42%),linear-gradient(150deg,var(--surface),var(--surface-2))}.store-product .package-icon{display:grid;place-items:center;width:58px;height:58px;border-radius:18px;background:#8b5cf625;color:#c0aaff;font-size:29px}.package-art{width:94px;height:94px;object-fit:contain;display:block;margin:0 auto 10px;filter:drop-shadow(0 12px 18px #00adb52b)}.store-product h2{font-size:24px;margin:22px 0 8px}.store-product p{color:var(--muted);font-size:13px;line-height:2;min-height:50px}.store-price{font-size:30px;font-weight:900;margin:20px 0}.store-price small{font-size:12px;color:var(--muted)}.store-product .btn{width:100%;justify-content:center;cursor:pointer}.store-note{width:min(850px,90%);margin:-55px auto 80px;color:var(--muted);font-size:12px;line-height:2;text-align:center}.store-gift{width:min(1000px,90%);margin:0 auto 80px;padding:25px;border:1px solid var(--line);border-radius:22px;background:var(--surface);display:flex;align-items:center;gap:22px}.store-gift img{width:105px;height:105px;object-fit:cover;border-radius:17px}.store-gift p{color:var(--muted);font-size:12px;line-height:2;margin-bottom:0}.store-footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid var(--line);font-size:11px}.store-footer a{color:#b69aff}.store-dialog[hidden]{display:none}.store-dialog{position:fixed;inset:0;z-index:500;display:grid;place-items:center;padding:18px}.store-dialog:before{content:"";position:absolute;inset:0;background:#03050bd9;backdrop-filter:blur(8px)}.store-dialog-box{position:relative;width:min(440px,100%);padding:28px;border:1px solid var(--line);border-radius:22px;background:var(--surface);box-shadow:0 25px 80px #0009}.store-dialog-box h2{margin-top:0}.store-dialog-box p{color:var(--muted);line-height:2;font-size:12px}.store-dialog-close{position:absolute;left:14px;top:12px;border:0;background:transparent;color:var(--text);font-size:26px;cursor:pointer}.store-dialog-box .btn{width:100%;justify-content:center}.store-copy{width:100%;margin-top:10px;padding:12px;border:1px solid var(--line);border-radius:12px;background:transparent;color:var(--text);font:inherit;cursor:pointer}.store-feedback{display:block;min-height:20px;color:#a78bfa;font-size:11px;margin-top:8px}@media(max-width:650px){.store-header-actions{gap:7px}.store-back{font-size:11px;padding:9px 11px}.store-products{grid-template-columns:1fr}.store-product{padding:24px}.store-gift{align-items:flex-start}.store-gift img{width:78px;height:78px}}
+
+/* VitoGram 2026 visual refinements */
+:root{--font:'Vazirmatn',Tahoma,sans-serif}
+@font-face{font-family:Vazirmatn;src:local('Vazirmatn'),local('Vazir');font-style:normal;font-weight:100 900;font-display:swap}
+.brand img,.loader-logo{object-fit:contain;background:transparent}
+.brand img{width:48px;height:48px;padding:2px;filter:drop-shadow(0 5px 14px #8458ff55)}
+.theme-toggle{position:relative!important;width:58px!important;height:40px!important;border-radius:14px!important;border:1px solid #8d78ff66!important;background:linear-gradient(110deg,#1b2440,#15112b)!important;display:flex;align-items:center;justify-content:space-between;padding:0 8px!important;overflow:hidden;transition:background .25s,border-color .25s}
+.theme-toggle .theme-sun,.theme-toggle .theme-moon{position:relative;z-index:2;font-size:16px;line-height:1;color:#ffe18a}
+.theme-toggle .theme-moon{color:#b8caff}
+.theme-knob{position:absolute;z-index:1;top:3px;right:3px;width:24px;height:32px;border-radius:10px;background:linear-gradient(145deg,#ffc85c,#ff8d39);box-shadow:0 4px 14px #ffad4260;transition:transform .3s cubic-bezier(.2,.8,.2,1),background .3s}
+html[data-theme=light] .theme-toggle .theme-knob{transform:translateX(-26px);background:linear-gradient(145deg,#8cafff,#4a7eff)}
+.nav-download{background:linear-gradient(110deg,#f7fbff,#ccecff 55%,#62c9ff)!important;color:#10284a!important;border:1px solid #8ad8ff!important;box-shadow:0 8px 24px #36aaff25;transition:transform .22s,box-shadow .22s,filter .22s}
+.nav-download:hover{transform:translateY(-2px);box-shadow:0 12px 28px #36aaff55;filter:saturate(1.15)}
+.about-visual{display:block;width:min(100%,360px);aspect-ratio:1.25;object-fit:cover;border-radius:24px;margin-top:22px;border:1px solid #9273ff55;box-shadow:0 20px 55px #06030d80;transform:perspective(900px) rotateY(7deg);transition:transform .35s}
+.about-visual:hover{transform:perspective(900px) rotateY(0) translateY(-4px)}
+@media(max-width:680px){.theme-toggle{width:58px!important;height:40px!important}.about-visual{width:100%;transform:none}}
+
+.store-star-art{display:flex;align-items:center;justify-content:center;gap:15px;margin:18px auto 8px;color:#cbbaff;font:800 10px Manrope,sans-serif;letter-spacing:2px}
+.store-star-art svg{width:105px;height:105px;filter:drop-shadow(0 12px 25px #f2a52a55);animation:starHover 5s ease-in-out infinite}
+@keyframes starHover{50%{transform:translateY(-9px) rotate(5deg)}}
+.store-product{transform-style:preserve-3d;transition:transform .35s,border-color .35s,box-shadow .35s}
+.store-product:hover{transform:perspective(900px) rotateY(-5deg) rotateX(2deg) translateY(-5px);border-color:#9b7aff;box-shadow:0 28px 65px #0007,0 0 25px #845dff20}
+.gift-showcase{width:min(1120px,92%);margin:0 auto 65px}
+.gift-showcase-head{text-align:center;margin-bottom:22px}.gift-showcase-head h2{font-size:clamp(25px,4vw,38px);margin:10px 0}.gift-showcase-head h2 em{color:#a98aff;font-style:normal}.gift-showcase-head p{color:var(--muted);font-size:12px}
+.gift-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.gift-card{min-width:0;padding:13px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(150deg,var(--surface),var(--surface-2));text-align:center;overflow:hidden;transition:transform .25s,border-color .25s,box-shadow .25s}
+.gift-card:hover{transform:translateY(-6px);border-color:#9673ff;box-shadow:0 18px 40px #0005}
+.gift-card img{display:block;width:100%;aspect-ratio:1.2;object-fit:contain;border-radius:13px;animation:giftFloat 5s ease-in-out infinite}
+.gift-card:nth-child(even) img{animation-delay:-2.5s}
+@keyframes giftFloat{50%{transform:translateY(-5px)}}
+.gift-card h3{font-size:13px;margin:8px 0}.gift-card strong{display:block;color:#ffcf67;font-size:23px;margin:7px 0 12px}.gift-card strong small{font-size:11px;color:var(--muted)}
+.gift-card .btn{width:100%;justify-content:center;font-size:11px;padding:10px 8px}
+@media(max-width:900px){.gift-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:580px){.gift-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.gift-card{padding:9px}.gift-card h3{font-size:11px}.gift-card strong{font-size:20px}.store-star-art svg{width:80px;height:80px}}
+@media(prefers-reduced-motion:reduce){.store-star-art svg,.gift-card img{animation:none}.store-product,.gift-card,.theme-knob{transition:none}}
+
+.gift-showcase{width:min(1180px,92%);margin:10px auto 76px}
+.gift-showcase-head{text-align:center;margin-bottom:28px}.gift-showcase-head h2{font-size:clamp(26px,4vw,40px);margin:9px 0}.gift-showcase-head h2 em{font-style:normal;color:#ad91ff}.gift-showcase-head p{color:var(--muted);font-size:12px}
+.gift-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.gift-card{padding:16px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,var(--surface),var(--surface-2));text-align:center;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s;perspective:800px}
+.gift-card:hover{transform:translateY(-6px);border-color:#a58aff;box-shadow:0 20px 55px #0006,0 0 22px #815bff22}
+.gift-image-wrap{height:190px;display:grid;place-items:center;border-radius:16px;background:radial-gradient(ellipse at 50% 70%,#8257ff25,transparent 68%),#070d1b55;overflow:hidden}
+.gift-image-wrap img{width:100%;height:100%;object-fit:contain;padding:10px;filter:drop-shadow(0 12px 17px #0008);transform-style:preserve-3d;transition:filter .3s}
+.gift-card h3{font-size:14px;margin:15px 0 8px}.gift-card strong{display:block;color:#ffd36b;font-size:25px;line-height:1.5}.gift-card strong small{font-size:12px;color:var(--muted)}.gift-toman{margin:2px 0 14px;color:var(--muted);font-size:11px}
+.gift-card .btn{width:100%;justify-content:center;font-size:11px;padding:11px}
+.gift-motion-1:hover img{animation:giftSpin 1.1s ease-in-out}
+.gift-motion-2:hover img{animation:giftGlowFloat 1.4s ease-in-out}
+.gift-motion-3:hover img{animation:giftTurnPop 1.1s ease-in-out}
+.gift-motion-4:hover img{animation:giftSpring .85s ease-in-out}
+.gift-motion-5:hover img{animation:giftDiagonal 1.1s ease-in-out}
+.gift-motion-6:hover img{animation:giftGlowFloat 1.4s ease-in-out}
+.gift-motion-7:hover img{animation:giftDiagonal 1.1s ease-in-out}
+.gift-motion-8:hover img{animation:giftTurnPop 1.1s ease-in-out}
+.gift-motion-9:hover img{animation:giftSpin 1.1s ease-in-out}
+.gift-motion-10:hover img{animation:giftGlowFloat 1.4s ease-in-out}
+.gift-motion-11:hover img{animation:giftSpring .85s ease-in-out}
+.gift-motion-12:hover img{animation:giftDiagonal 1.1s ease-in-out}
+@keyframes giftSpin{to{transform:rotateY(360deg)}}
+@keyframes giftGlowFloat{50%{transform:translateY(-12px) scale(1.05);filter:drop-shadow(0 0 22px #9b79ff)}}
+@keyframes giftTurnPop{50%{transform:rotateY(180deg) scale(1.12)}}
+@keyframes giftSpring{0%,100%{transform:translateY(0)}35%{transform:translateY(-22px)}60%{transform:translateY(5px)}80%{transform:translateY(-8px)}}
+@keyframes giftDiagonal{50%{transform:rotateZ(12deg) rotateY(-20deg) scale(1.08);filter:drop-shadow(0 0 18px #8c6dff)}}
+.store-star-art svg{animation:starLook 4.5s ease-in-out infinite;transform-origin:center}
+@keyframes starLook{0%,100%{transform:translateX(0) rotateY(-12deg)}50%{transform:translateX(12px) rotateY(18deg)}}
+.store-product:nth-child(2):hover{transform:perspective(900px) rotateY(5deg) rotateX(-2deg) translateY(-5px)}
+.store-product:nth-child(1):hover{transform:perspective(900px) rotateY(-5deg) rotateX(2deg) translateY(-5px)}
+@media(max-width:950px){.gift-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.gift-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gift-card{padding:10px}.gift-image-wrap{height:145px}.gift-card h3{font-size:12px}.gift-card strong{font-size:21px}}
+@media(prefers-reduced-motion:reduce){.gift-card:hover .gift-image-wrap img,.store-star-art svg{animation:none!important}.gift-card,.gift-image-wrap img,.store-product{transition:none}}
+
+/* VitoGram shared graphite + teal visual system */
+:root{--bg:#222831;--surface:#393E46;--surface-2:#303640;--text:#EEEEEE;--muted:#b8c0c9;--line:rgba(238,238,238,.13);--shadow:0 18px 55px rgba(0,0,0,.24);--grad:linear-gradient(120deg,#00ADB5,#087e87)}
+:root[data-theme="light"]{--bg:#f3f6f7;--surface:#fff;--surface-2:#f5f8f9;--text:#222831;--muted:#59636c;--line:rgba(34,40,49,.13);--shadow:0 16px 42px rgba(34,40,49,.09);color-scheme:light}
+body{background:var(--bg)!important;color:var(--text)!important;transition:background .25s,color .25s}
+.header{background:color-mix(in srgb,var(--bg) 88%,transparent)!important;border-bottom-color:var(--line)!important}
+.store-back,.store-product,.store-gift,.store-dialog-box,.premium-plan{border-color:var(--line)!important}
+.store-product,.store-gift,.store-dialog-box{background:var(--surface)!important;color:var(--text)}
+.store-product.featured,.premium-plan{background:linear-gradient(145deg,var(--surface),var(--surface-2))!important}
+.store-product .package-icon{background:#00adb522!important;color:#00ADB5!important}
+.store-price,.plan-price{color:#00ADB5!important}
+.store-product .btn,.pay-option button,.pay-option a,.btn.primary{background:linear-gradient(110deg,#00ADB5,#087e87)!important}
+.store-dialog:before{background:#101820d9}
+a:focus-visible,button:focus-visible{outline:2px solid #00ADB5;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.account-entry{display:inline-grid;place-items:center;width:38px;height:38px;flex:0 0 38px;border-radius:12px;border:1px solid #00adb566;background:#00adb51a;color:#8ceced;font-size:21px;text-decoration:none}
+</style><meta name="keywords" content="استارز ویتوگرام، خرید گیفت ویتوگرام، VitoGram Stars، VitoGram Gifts"><meta name="author" content="VITOGRAM"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="VITOGRAM"><meta property="og:title" content="VitoGram Stars ویتوگرام | VITOGRAM Stars"><meta property="og:description" content="فروشگاه اختصاصی VitoGram Stars ویتوگرام؛ مشاهده بسته‌های استارز و ثبت درخواست خرید."><meta property="og:image" content="/assets/vitogram-logo.webp"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="VitoGram Stars ویتوگرام | VITOGRAM Stars"><meta name="twitter:description" content="فروشگاه اختصاصی VitoGram Stars ویتوگرام؛ مشاهده بسته‌های استارز و ثبت درخواست خرید."><meta name="twitter:image" content="/assets/vitogram-logo.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"VitoGram Stars ویتوگرام | VITOGRAM Stars","description":"فروشگاه اختصاصی VitoGram Stars ویتوگرام؛ مشاهده بسته‌های استارز و ثبت درخواست خرید.","inLanguage":"fa","isPartOf":{"@type":"WebSite","name":"VITOGRAM"}}</script><meta name="description" content="بسته‌های استارز در فروشگاه ویتوگرام؛ جزئیات، قیمت‌های ثبت‌شده و شرایط سفارش را مشاهده کنید."><link rel="stylesheet" href="support-widget.css"><style>
+.stars-hero{position:relative;overflow:hidden;padding:62px 20px 34px!important;text-align:center;background:radial-gradient(ellipse at 50% 30%,#ffb72b1c,transparent 55%)}
+.stars-hero-art{display:flex;align-items:center;justify-content:center;gap:20px;margin:22px auto 10px;max-width:460px}
+.stars-hero-art img{width:128px;height:128px;object-fit:contain;filter:drop-shadow(0 12px 30px #ffb31c66);animation:starBob 5s ease-in-out infinite}
+.stars-hero-art div{display:grid;text-align:right;gap:7px}.stars-hero-art b{color:#ffd36b;letter-spacing:2px}.stars-hero-art span{color:var(--muted);font-size:12px}
+@keyframes starBob{50%{transform:translateY(-8px) rotate(5deg)}}
+.store-rate{border-color:#ffbf4a55!important;background:linear-gradient(145deg,#ffbd2b18,#ff7c1110)!important}.store-rate strong{color:#ffd166!important}
+.stars-shop{width:min(1060px,92%);margin:10px auto 65px}
+.stars-shop-heading{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}.stars-shop-heading h2{margin:8px 0;font-size:25px}.stars-shop-heading p{color:var(--muted);font-size:12px;margin:0}
+.stars-api-status{font-size:11px;color:#b9c5d5;border:1px solid var(--line);border-radius:30px;padding:9px 13px}
+.stars-custom{display:grid;grid-template-columns:1fr 1.15fr;gap:22px;align-items:center;padding:24px;border:1px solid #f3b53b44;border-radius:22px;background:radial-gradient(circle at 5% 10%,#ffb82b1d,transparent 38%),linear-gradient(145deg,#292d36,#202630);margin-bottom:20px}
+.stars-custom h3{margin:7px 0;font-size:20px}.stars-custom p{color:var(--muted);font-size:12px}.custom-kicker{color:#ffcf65;font-size:11px;font-weight:800}
+.stars-custom-controls{display:grid;grid-template-columns:1fr 1fr;gap:9px 12px;align-items:center}.stars-custom-controls label{grid-column:1/-1;color:#e8d5a5;font-size:12px}
+.stars-custom-controls input{width:100%;min-width:0;padding:13px;border-radius:12px;border:1px solid #ffca604d;background:#171d27;color:#fff;font:inherit;direction:ltr;text-align:center}
+.custom-total{display:grid;gap:4px;text-align:right}.custom-total span{font-size:10px;color:var(--muted)}.custom-total strong{font-size:17px;color:#ffd166}
+.stars-custom-controls button{grid-column:1/-1;background:linear-gradient(110deg,#ffcf57,#e88a12)!important;color:#281a05!important}
+.stars-package-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.stars-package-card{position:relative;text-align:center;padding:22px 15px;border:1px solid #e8ad3944;border-radius:20px;background:linear-gradient(155deg,#34313a,#242a34);transition:transform .25s,border-color .25s,box-shadow .25s}
+.stars-package-card:hover{transform:translateY(-5px);border-color:#ffc85b;box-shadow:0 15px 40px #ffb52a20}
+.stars-package-card img{width:70px;height:70px;object-fit:contain;filter:drop-shadow(0 7px 15px #ffba3150)}
+.stars-package-card h3{font-size:19px;margin:8px 0;color:#ffe09a}.stars-package-card p{color:var(--muted);font-size:11px;margin:5px 0 14px}
+.stars-package-card strong{display:block;color:#ffd166;font-size:17px;margin-bottom:14px}.stars-package-card button{width:100%;background:linear-gradient(110deg,#ffcf57,#e88a12)!important;color:#281a05!important}
+.stars-package-card.featured{border-color:#ffd166;box-shadow:inset 0 0 30px #ffbd2b0d}.stars-package-card .popular{position:absolute;top:10px;right:10px;font-size:9px;color:#251a05;background:#ffd166;padding:5px 8px;border-radius:20px}
+.stars-order-state{min-height:26px;margin-top:16px;color:#ffd88a;font-size:12px;line-height:1.9}
+.stars-empty,.stars-error{grid-column:1/-1;padding:22px;border:1px dashed var(--line);border-radius:16px;color:var(--muted);text-align:center;line-height:2}
+@media(max-width:800px){.stars-package-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stars-custom{grid-template-columns:1fr}.stars-shop-heading{align-items:start;flex-direction:column}}
+@media(max-width:480px){.stars-package-grid{grid-template-columns:1fr 1fr;gap:9px}.stars-package-card{padding:16px 10px}.stars-package-card img{width:58px;height:58px}.stars-package-card h3{font-size:16px}.stars-package-card strong{font-size:14px}.stars-hero-art img{width:95px;height:95px}}
+@media(prefers-reduced-motion:reduce){.stars-hero-art img{animation:none}.stars-package-card{transition:none}}
+</style>
+<link rel="stylesheet" href="site-enhancements.css"><link rel="stylesheet" href="cinematic-loading.css"><link rel="stylesheet" href="commerce.css"><link rel="canonical" href="https://vitogram.ir/stars.html"><link rel="stylesheet" href="christmas.css"></head><body class="store-page"><header class="header site-header vg-site-header">
+  <a class="brand vg-brand" href="index.html#home" aria-label="VitoGram، صفحه اصلی">
+    <img src="assets/vitogram-mark.svg" alt="لوگوی رسمی VitoGram" width="48" height="48" loading="eager" decoding="async"><span class="brand-word">Vito<span>Gram</span><small>THE FUTURE OF MESSAGING</small></span>
+  </a>
+  <button class="menu-toggle vg-menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="باز کردن منو"><i></i><i></i><i></i></button>
+  <nav class="nav main-nav vg-main-nav" id="main-nav" aria-label="منوی اصلی">
+<div class="nav-item has-dropdown vg-nav-item">
+      <button class="nav-trigger vg-nav-trigger" type="button" aria-expanded="false"><span class="vg-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="m12 2 9 10-9 10L3 12z" stroke="currentColor" stroke-width="1.8"/><path d="m12 7 4.5 5-4.5 5-4.5-5z" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v5m0 10v5" stroke="currentColor" stroke-width="1.3"/></svg></span>معرفی ویتوگرام <span class="vg-chevron" aria-hidden="true">⌄</span></button>
+      <div class="dropdown vg-dropdown">
+        <a href="index.html#about"><span aria-hidden="true">◎</span>درباره ویتوگرام</a>
+        <a href="index.html#features"><span aria-hidden="true">✦</span>ویژگی‌های ویتوگرام</a>
+        <a href="index.html#about"><span aria-hidden="true">◇</span>چرا ویتوگرام؟</a>
+        <a href="index.html#contact"><span aria-hidden="true">✉</span>ارتباط با ما</a>
+      </div>
+    </div>
+    <div class="nav-item has-dropdown vg-nav-item">
+      <button class="nav-trigger vg-nav-trigger" type="button" aria-expanded="false"><span class="vg-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="3" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/><rect x="3" y="14" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/><rect x="14" y="14" width="7" height="7" rx="1.6" stroke="currentColor" stroke-width="1.8"/></svg></span>امکانات <span class="vg-chevron" aria-hidden="true">⌄</span></button>
+      <div class="dropdown vg-dropdown">
+        <a href="index.html#features"><span aria-hidden="true">☷</span>امکانات پیام‌رسان</a>
+        <a href="index.html#features"><span aria-hidden="true">✧</span>قابلیت‌های ویژه</a>
+        <a href="index.html#privacy"><span aria-hidden="true">◉</span>امنیت و حریم خصوصی</a>
+        <a href="index.html#updates"><span aria-hidden="true">↗</span>قابلیت‌های جدید</a>
+      </div>
+    </div>
+    <div class="nav-item has-dropdown vg-nav-item">
+      <button class="nav-trigger vg-nav-trigger" type="button" aria-expanded="false"><span class="vg-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5 14.5 9.5 21.5 12l-7 2.5-2.5 7-2.5-7-7-2.5 7-2.5z" fill="currentColor"/><path d="m19 2 .8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8z" fill="currentColor" opacity=".65"/></svg></span>فروشگاه <span class="vg-chevron" aria-hidden="true">⌄</span></button>
+      <div class="dropdown vg-dropdown">
+        <a href="stars.html"><span aria-hidden="true">★</span>صفحه VitoGram Stars</a>
+        <a href="gifts.html"><span aria-hidden="true">🎁</span>صفحه VitoGram Gifts</a>
+        <a href="premium.html"><span aria-hidden="true">♛</span>اشتراک Premium</a>
+        <a href="index.html#guide"><span aria-hidden="true">ⓘ</span>راهنمای خرید</a>
+      </div>
+    </div>
+    <div class="nav-item has-dropdown vg-nav-item">
+      <button class="nav-trigger vg-nav-trigger" type="button" aria-expanded="false"><span class="vg-nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v17H6.5A2.5 2.5 0 0 0 4 21.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 5v16.5M8 6h8m-8 4h8m-8 4h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>آموزش و راهنما <span class="vg-chevron" aria-hidden="true">⌄</span></button>
+      <div class="dropdown vg-dropdown">
+        <a href="index.html#guide"><span aria-hidden="true">➜</span>آموزش شروع کار</a>
+        <a href="stars.html#star-package-grid"><span aria-hidden="true">★</span>آموزش خرید استارز</a>
+        <a href="gifts.html#gift-title"><span aria-hidden="true">🎁</span>آموزش گیفت‌ها</a>
+        <a href="index.html#faq"><span aria-hidden="true">؟</span>سؤالات متداول</a>
+      </div>
+    </div>
+  </nav>
+  <div class="header-actions vg-header-actions">
+    <button aria-label="تغییر حالت شب و روز" class="theme-toggle" title="تغییر حالت شب و روز" type="button"><span class="theme-sun" aria-hidden="true">☼</span><span class="theme-moon" aria-hidden="true">☾</span><span class="theme-knob" aria-hidden="true"></span></button>
+    <a class="nav-download" href="https://download.vitogram.ir/base.apk" rel="noopener"><span>دانلود اپلیکیشن</span><b aria-hidden="true">↙</b></a>
+  </div>
+</header><main><section class="store-head section stars-hero">
+<div class="section-tag">VITOGRAM · STARS STORE</div>
+<h1>خرید <em>استارز ویتوگرام</em></h1>
+<p>تعداد دلخواهتان را انتخاب کنید یا یکی از بسته‌های پیشنهادی را سفارش دهید. قیمت‌گذاری شفاف و بر اساس نرخ پایه هر استارز.</p>
+<div class="stars-hero-art"><img src="assets/vitogram-stars-gold.webp" alt="ستاره طلایی ویتوگرام" loading="lazy" decoding="async"><div><b>VITOGRAM STARS</b><span>درخشان‌تر ارتباط بگیر ✦</span></div></div>
+<div class="store-rate"><span>نرخ پایه هر استار</span><strong>۵۰۰ تومان</strong><small>قیمت نهایی پیش از ثبت سفارش نمایش داده می‌شود.</small></div>
+</section>
+<section class="store-gift" style="margin-top:22px"><img src="assets/03-wizard-hat.webp" alt="گیفت ویتوگرام" loading="lazy" decoding="async"><div><b>به دنبال گیفت ویتوگرام هستید؟</b><p>گیفت‌ها در فروشگاه مستقل و صفحه اختصاصی نمایش داده می‌شوند.</p><a href="gifts.html">ورود به فروشگاه VitoGram Gifts ←</a></div></section>
+<section class="stars-shop" aria-labelledby="star-package-title">
+<div class="stars-shop-heading"><div><span class="section-tag">CHOOSE YOUR STARS</span><h2 id="star-package-title">بسته‌های پیشنهادی</h2><p>قیمت هر بسته به‌صورت خودکار از نرخ پایه محاسبه می‌شود.</p></div><div class="stars-api-status" id="stars-api-status" role="status">در حال دریافت بسته‌ها…</div></div>
+<div class="stars-custom">
+<div class="stars-custom-copy"><span class="custom-kicker">سفارش دلخواه</span><h3>تعداد استار دلخواهت را وارد کن</h3><p>حداقل تعداد سفارش ۱ استار است.</p></div>
+<div class="stars-custom-controls"><label for="custom-stars">تعداد استار</label><input id="custom-stars" type="number" min="1" max="1000000" step="1" value="100" inputmode="numeric"><div class="custom-total"><span>مبلغ قابل پرداخت</span><strong id="custom-total">۵۰٬۰۰۰ تومان</strong></div><button id="custom-star-order" type="button" class="btn primary">ثبت سفارش استارز</button></div>
+</div>
+<div class="stars-package-grid" id="star-package-grid" aria-live="polite">
+<article class="stars-package-skeleton">در حال آماده‌سازی فروشگاه…</article>
+</div>
+<div class="stars-order-state" id="stars-order-state" aria-live="polite"></div>
+</section>
+<p class="store-note">توجه: ثبت سفارش در حساب کاربری انجام می‌شود؛ ثبت سفارش به معنی پرداخت موفق نیست. درگاه بانکی تا زمان اتصال سرویس پرداخت واقعی غیرفعال باقی می‌ماند و وضعیت سفارش در پنل کاربری قابل پیگیری است.</p></main><footer class="store-footer">© 2026 VitoGram · <a href="index.html">صفحه اصلی</a> · <a href="mailto:info@vitogram.ir">پشتیبانی</a></footer><div class="store-dialog" id="store-dialog" hidden role="dialog" aria-modal="true" aria-labelledby="dialog-title"><div class="store-dialog-box"><button class="store-dialog-close" type="button" aria-label="بستن">×</button><h2 id="dialog-title">ثبت درخواست خرید</h2><p id="dialog-summary"></p><b id="dialog-price"></b><label class="field">کد تخفیف (اختیاری)<input id="store-discount" maxlength="32" placeholder="کد تخفیف"></label><p>برای تکمیل هماهنگی، درخواست از طریق ایمیل برای پشتیبانی ارسال می‌شود.</p><a class="btn primary" id="dialog-email" href="mailto:info@vitogram.ir">ارسال درخواست با ایمیل ↗</a><button class="store-copy" id="store-copy" type="button">کپی ایمیل پشتیبانی</button><span class="store-feedback" id="store-feedback" aria-live="polite"></span></div></div><script>
+(()=> {
+ const dialog=document.getElementById('store-dialog'),summary=document.getElementById('dialog-summary'),price=document.getElementById('dialog-price'),feedback=document.getElementById('store-feedback');
+ const fmt=n=>new Intl.NumberFormat('fa-IR').format(Number(n)||0),key=()=>('vg_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,12));
+ const state=document.getElementById('stars-order-state'),apiStatus=document.getElementById('stars-api-status'),grid=document.getElementById('star-package-grid');
+ let unitPrice=500, packages=[];
+ async function api(url,opt={}){const r=await fetch(url,{...opt,credentials:'same-origin',headers:{'content-type':'application/json',...(opt.headers||{})}});let d={};try{d=await r.json()}catch{}if(r.status===401){location.href='auth.html?next='+encodeURIComponent(location.pathname);throw Error('برای ثبت سفارش ابتدا وارد حساب شوید.')}if(!r.ok)throw Error(d.error||'ارتباط با سرور برقرار نشد.');return d}
+ function close(){dialog.hidden=true;document.body.style.overflow=''}
+ function openDialog(title,amount){summary.textContent=title;price.textContent=fmt(amount)+' تومان';const dc=document.getElementById('store-discount');if(dc)dc.value='';feedback.textContent='';dialog.hidden=false;document.body.style.overflow='hidden'}
+ async function submitStars(payload){state.textContent='در حال ثبت سفارش امن…';try{const discount_code=document.getElementById('store-discount')?.value?.trim();const d=await api('/api/user/star-orders',{method:'POST',body:JSON.stringify({...payload,discount_code:discount_code||undefined,idempotency_key:key()})});state.textContent=`سفارش شماره ${fmt(d.order_id)} ثبت شد؛ وضعیت: ${d.message||'در انتظار پرداخت'}`;}catch(e){state.textContent=e.message;}}
+ const input=document.getElementById('custom-stars'),total=document.getElementById('custom-total');
+ function updateTotal(){let n=Math.max(1,Math.min(1000000,Math.floor(Number(input.value)||1)));total.textContent=fmt(n*unitPrice)+' تومان';}
+ input.addEventListener('input',updateTotal);
+ document.getElementById('custom-star-order').addEventListener('click',()=>{let n=Math.floor(Number(input.value));if(!Number.isInteger(n)||n<1||n>1000000){state.textContent='تعداد باید بین ۱ تا ۱٬۰۰۰٬۰۰۰ استار باشد.';return;}openDialog(`${fmt(n)} استارز دلخواه`,n*unitPrice);submitStars({stars:n});});
+ function renderPackages(list){grid.innerHTML=list.map((x,i)=>`<article class="stars-package-card ${i===1?'featured':''}">${i===1?'<span class="popular">پیشنهاد ویژه</span>':''}<img src="assets/vitogram-stars-gold.webp" alt="" loading="lazy" decoding="async"><h3>${fmt(x.stars)} استار</h3><p>${x.name||'بسته پیشنهادی'}</p><strong>${fmt(x.price_irr)} تومان</strong><button class="btn primary package-order" type="button" data-id="${x.id}">ثبت سفارش</button></article>`).join('');grid.querySelectorAll('.package-order').forEach(btn=>btn.addEventListener('click',()=>{const pkg=packages.find(x=>String(x.id)===btn.dataset.id);if(!pkg)return;openDialog(`${fmt(pkg.stars)} استارز`,pkg.price_irr);submitStars({package_id:pkg.id});}));}
+ async function loadPackages(){try{const d=await api('/api/store/stars');unitPrice=Number(d.unit_price_irr)||500;packages=Array.isArray(d.packages)?d.packages:[];apiStatus.textContent='اتصال به فروشگاه برقرار است';if(packages.length){renderPackages(packages)}else{grid.innerHTML='<div class="stars-empty">در حال حاضر بسته آماده‌ای فعال نیست؛ می‌توانید تعداد دلخواه را ثبت کنید.</div>';}updateTotal();}catch(e){apiStatus.textContent='اتصال موقتاً در دسترس نیست';grid.innerHTML='<div class="stars-error">دریافت بسته‌ها با مشکل روبه‌رو شد. صفحه خالی نمانده است؛ سفارش دلخواه پس از بازیابی ارتباط با سرور قابل ثبت خواهد بود.<br>'+e.message+'</div>';}}
+ // Existing gift request flow is retained; orders are created by the authenticated backend.
+ async function giftOrder(btn){try{feedback.textContent='در حال ثبت درخواست هدیه…';const gifts=await api('/api/store/gifts');const gift=gifts.gifts.find(x=>x.name===btn.dataset.gift);if(!gift)throw Error('اطلاعات این هدیه پیدا نشد.');const d=await api('/api/user/orders',{method:'POST',body:JSON.stringify({gift_id:gift.id,quantity:1,discount_code:document.getElementById('store-discount')?.value?.trim(),idempotency_key:key()})});feedback.textContent=`سفارش شماره ${fmt(d.order_id)} ثبت شد. ${d.message||''}`;}catch(e){feedback.textContent=e.message;}}
+ document.querySelectorAll('.gift-buy').forEach(btn=>btn.addEventListener('click',()=>{openDialog(`درخواست ${btn.dataset.gift}`,+btn.dataset.price);giftOrder(btn)}));
+ document.querySelector('.store-dialog-close')?.addEventListener('click',close);dialog?.addEventListener('click',e=>{if(e.target===dialog)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dialog&&!dialog.hidden)close()});
+ loadPackages();
+})();
+</script><script defer src="site-nav.js"></script><script src="support-widget.js" defer></script><script defer src="theme-sync.js"></script><script defer src="site-enhancements.js"></script><script defer src="christmas.js"></script></body></html>

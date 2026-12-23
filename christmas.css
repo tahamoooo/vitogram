@@ -1,0 +1,29 @@
+
+/* Christmas edition: decorative layers never intercept input. */
+.vg-xmas-badge{display:inline-block;font-size:19px;vertical-align:middle;margin-inline:5px;pointer-events:none}
+.vg-xmas-banner{position:relative;isolation:isolate;overflow:hidden;max-width:1180px;margin:20px auto;padding:24px clamp(18px,4vw,48px);border:1px solid #e8bc66;border-radius:22px;background:linear-gradient(115deg,#492276,#812c48 56%,#174b46);color:#fff;box-shadow:0 10px 32px #21113b30;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.vg-xmas-banner h2{color:#ffe2a1;margin:0 0 8px;font-size:clamp(20px,3vw,32px)}
+.vg-xmas-banner p{margin:4px 0;color:#fff;line-height:1.9;font-size:14px}
+.vg-xmas-banner a{display:inline-block;background:#ffe0a0;color:#38213c;padding:11px 22px;border-radius:12px;font-weight:bold;text-decoration:none}
+.vg-xmas-banner a:focus-visible,.vg-snow-toggle:focus-visible{outline:2px solid #ffca65;outline-offset:3px}
+.vg-xmas-banner .vg-xmas-deco{font-size:30px;letter-spacing:5px}
+.vg-snow-layer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20;contain:strict}
+.vg-snowflake{position:absolute;top:-20px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:var(--o);animation:vg-snowfall var(--d) linear var(--delay) infinite;will-change:transform}
+@keyframes vg-snowfall{to{transform:translate3d(22px,110vh,0)}}
+.vg-snow-toggle{position:fixed;bottom:14px;inset-inline-start:14px;z-index:40;border:1px solid #b69af0;background:#292345;color:#fff;border-radius:20px;padding:8px 13px;font:inherit;font-size:12px;cursor:pointer;box-shadow:0 3px 12px #0002}
+.vg-xmas-header{border-bottom:1px solid #e8bd6b70}
+.vg-xmas-footer{color:#c79b4b;text-align:center;padding:8px;font-size:13px;pointer-events:none}
+.vg-xmas-store{background-image:radial-gradient(ellipse at 85% 0%,#d7a64b18,transparent 35%),radial-gradient(ellipse at 10% 12%,#8d63ff20,transparent 38%)}
+.vg-xmas-store .store-product,.vg-xmas-store .premium-plan,.vg-xmas-store .gift-card{border-color:#d6a95766}
+@media(hover:hover){.vg-xmas-store .store-product:hover,.vg-xmas-store .premium-plan:hover{box-shadow:0 0 22px #d6a95735}
+@media(max-width:600px){.vg-xmas-banner{margin:12px 10px;padding:18px}.vg-snow-toggle{bottom:8px;inset-inline-start:8px}}
+@media(prefers-reduced-motion:reduce){.vg-snow-layer{display:none!important}.vg-xmas-store *{scroll-behavior:auto!important}}
+
+.vg-xmas-store .gift-card{border-color:#d6a95766}
+.vg-xmas-store .gift-image-wrap{background-image:radial-gradient(ellipse at 50% 80%,#e8b65b22,transparent 65%)}
+.vg-xmas-store .gift-showcase-head h2::after{content:" 🎁";font-size:.8em}
+.vg-xmas-store .premium-head .section-tag::after{content:" ✦ 🎄"}
+.vg-xmas-store .store-head .section-tag::after{content:" ✨"}
+.vg-xmas-header{box-shadow:0 2px 16px #c9904920}
+@media(hover:hover){.vg-xmas-store .gift-card:hover{box-shadow:0 0 20px #d6a95740}}
+@media(prefers-reduced-motion:reduce){.vg-xmas-store .premium-emblem{animation:none!important}}

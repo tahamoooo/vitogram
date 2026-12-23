@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" role="img" aria-labelledby="t">
+<title id="t">گیفت ساعت مچی سه‌بعدی</title>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#26145b"/><stop offset="1" stop-color="#07172f"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#a9b9ef"/><stop offset=".7" stop-color="#5d50a9"/><stop offset="1" stop-color="#e8dfff"/></linearGradient>
+ <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d7baff"/><stop offset=".5" stop-color="#8754ff"/><stop offset="1" stop-color="#392078"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#9865ff" stop-opacity=".7"/><stop offset="1" stop-color="#9865ff" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<rect width="360" height="300" rx="28" fill="url(#bg)"/>
+<ellipse cx="180" cy="248" rx="120" ry="24" fill="#8b5cff" opacity=".35" filter="url(#shadow)"/>
+<ellipse cx="180" cy="245" rx="100" ry="17" fill="none" stroke="#9b70ff" stroke-width="3" opacity=".8"/>
+<ellipse cx="180" cy="245" rx="78" ry="11" fill="#27164d" stroke="#4f39a1" stroke-width="2"/>
+<circle cx="180" cy="130" r="115" fill="url(#glow)" opacity=".6"/>
+
+<g transform="translate(180 140) rotate(12)">
+ <rect x="-35" y="-118" width="70" height="236" rx="22" fill="url(#metal)" stroke="#d9d2ff" stroke-width="4"/>
+ <path d="M-28-105h56v210h-56z" fill="#30264f" opacity=".6"/>
+ <rect x="-64" y="-69" width="128" height="138" rx="26" fill="url(#metal)" stroke="#f0e8ff" stroke-width="5"/>
+ <rect x="-53" y="-58" width="106" height="116" rx="20" fill="#10172e" stroke="#9d83ff" stroke-width="3"/>
+ <circle r="43" fill="#131c35" stroke="#c9b8ff" stroke-width="3"/>
+ <circle r="4" fill="#ffcf66"/><path d="M0 0V-29M0 0L23 15" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+ <path d="M0-36v7m36 29h-7m-29 36v-7m-36-29h7" stroke="#d9d2ff" stroke-width="3"/>
+</g>
+<path d="M60 60l5 12 12 5-12 5-5 12-5-12-12-5 12-5zM294 76l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#ffcf66" opacity=".9"/>
+</svg>

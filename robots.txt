@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /user.html
+Disallow: /auth.html
+Disallow: /api/
+Disallow: /data/
+
+Sitemap: https://vitogram.ir/sitemap.xml

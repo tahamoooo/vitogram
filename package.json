@@ -1,0 +1,13 @@
+{
+  "name": "vitogram-platform",
+  "version": "2.8.0",
+  "private": true,
+  "description": "VitoGram website with secure role-based account and admin panels",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
